@@ -1,0 +1,33 @@
+# Calculator 1st attempt
+#made it better yay!!!!!!!!!!!!
+while True:
+    print("-------Calculator------------")
+
+    num1 = float(input("ENTER first number: "))
+    num2 = float(input("ENTER second number: "))
+    op = input("ENTER operator (+,-,*,/): ")
+
+    if op == "+":
+        sum = num1 + num2
+        print(sum)
+
+    elif op == "-":
+        sum = num1 - num2
+        print(sum)
+
+    elif op == "*":
+        sum = num1 * num2
+        print(sum)
+
+    elif op == "/":
+        sum = num1 / num2
+        print(sum)
+
+    else:
+        print("Invalid operator")
+
+    
+    print("----------------------------")    
+    a = input("Do you want to calculate again? : ").lower()
+    if a == "no":
+        break
