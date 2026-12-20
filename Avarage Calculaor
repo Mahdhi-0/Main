@@ -1,0 +1,14 @@
+from functools import reduce
+while True:
+    print("------AVARAGE CALCULATOR--------")
+    n =input("ENTER TH NUMBERS: ")
+    if ","in n :
+        n=n.replace(",", " ")
+    num = list(map(int,n.split()))
+    x = reduce(lambda a,b : a+b,num)
+    y = x / len(num)
+    print(y)
+    inp = input("DO YOU WANT TO CALCULATE AGAIN? [Y/N] : ").lower()
+    if inp == "n":
+        print("thanks for using")
+        break
