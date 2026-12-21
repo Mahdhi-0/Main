@@ -1,0 +1,33 @@
+word = "elephant"
+chance = 10
+add = []
+done = False
+
+while not done:
+    guess = input(f"Your chances are {chance}.Guess the letter: ").lower().strip()
+    
+    if len(guess) != 1:
+        print("Guess 1 letter at a time..")
+        continue
+    if guess in add:
+        print("You have already guessed this letter..!")
+        continue
+    
+    add.append(guess)
+    if guess not in word:
+        chance -= 1
+        print("Wrong guess!!")
+        if chance == 0:
+            print("You lost the game.....")
+            break
+    for i in word:
+        if i in add:
+            print(i,end =" ")
+        else:
+            print("_",end = " ")
+    done = True
+    for i in word:
+        if i not in add:
+            done = False
+    if done:
+        print("You won the game!!!!!!!!")
